@@ -1,6 +1,6 @@
 ## Hi there 👋, I'm Anitha S 
 
-Front End Developer • Python • AI
+## Front End Developer • Python • AI
 
 - 🌱 Currently exploring Cloud Computing and modern software development technologies
   
