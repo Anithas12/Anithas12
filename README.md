@@ -2,7 +2,7 @@
 
   Front End Developer • Python • AI
 
-- 🌱 Currently exploring Cloud Computing and modern software development technologies
+- ☁️ Currently exploring Cloud Computing and modern software development technologies
   
 - 🎯 Looking to collaborate on projects that solve real-world problems
 
