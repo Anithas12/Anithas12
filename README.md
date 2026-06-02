@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Anitha S 
+## Hi there 👋, I'm Anitha S 
 
 Front End Developer • Python • AI
 
