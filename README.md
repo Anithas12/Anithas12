@@ -6,6 +6,6 @@
   
 - 🎯 Looking to collaborate on projects that solve real-world problems
 
-- 📫 How to reach me anithas2277@gmail.com
+- 📫 How to reach me anithas8104@gmail.com
 
 ⚡ I'm probably searching for a solution while you're reading this.
